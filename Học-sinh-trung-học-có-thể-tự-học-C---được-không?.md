@@ -1,0 +1,1 @@
+Trả lời: Hoàn toàn tự học được.
